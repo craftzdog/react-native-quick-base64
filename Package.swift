@@ -39,8 +39,6 @@ let package = Package(
             ],
             cxxSettings: [
                 .define("RCT_NEW_ARCH_ENABLED", to: "1"),
-                // Rename the vendored simdutf and drop its C API so it can link beside
-                // another simdutf in the same image (e.g. Nitro Modules' simdutf-swift).
                 .define("simdutf", to: "quickbase64_simdutf"),
                 .define("QUICKBASE64_NO_SIMDUTF_C_API"),
                 .headerSearchPath("cpp"),
